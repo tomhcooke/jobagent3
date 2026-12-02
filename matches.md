@@ -1,16 +1,12 @@
 # Job Matches
 
-Last checked: December 01, 2026 at 03:39 AM
+Last checked: December 02, 2026 at 11:37 AM
 
-## New (1)
+## New (0)
 
-### [not scored] uniti – Senior Implementation Manager (PST based) (ashby)
-- Posted: 2026-11-30
-- Date added: 2026-12-01
-- Location: Remote - West Coast Preferred
-- Link: https://jobs.ashbyhq.com/uniti/3c31295f-1869-4dc2-9c28-fa79c7f77aa1
+*Nothing here.*
 
-## Previously Viewed (158)
+## Previously Viewed (159)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -766,6 +762,12 @@ Last checked: December 01, 2026 at 03:39 AM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [not scored] uniti – Senior Implementation Manager (PST based) (ashby)
+- Posted: 2026-11-30
+- Date added: 2026-12-01
+- Location: Remote - West Coast Preferred
+- Link: https://jobs.ashbyhq.com/uniti/3c31295f-1869-4dc2-9c28-fa79c7f77aa1
 
 ### [not scored] abnormalsecurity – Director, Professional Services (greenhouse)
 - Posted: 2026-11-25
