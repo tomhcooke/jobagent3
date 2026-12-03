@@ -1,10 +1,14 @@
 # Job Matches
 
-Last checked: December 02, 2026 at 11:37 AM
+Last checked: December 03, 2026 at 03:40 PM
 
-## New (0)
+## New (1)
 
-*Nothing here.*
+### [not scored] ClassWallet – Implementation Specialist (workable)
+- Posted: unknown
+- Date added: 2026-12-03
+- Location: Remote
+- Link: https://jobs.workable.com/view/psjuEaFAGamVwTgwsVfyEw/remote-implementation-specialist-in-united-states-at-classwallet
 
 ## Previously Viewed (159)
 
