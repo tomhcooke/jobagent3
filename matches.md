@@ -1,16 +1,16 @@
 # Job Matches
 
-Last checked: December 03, 2026 at 03:40 PM
+Last checked: December 04, 2026 at 09:26 PM
 
 ## New (1)
 
-### [not scored] ClassWallet – Implementation Specialist (workable)
+### [not scored] Prochant US – Revenue Cycle Implementation Manager- DME/Infusion (workable)
 - Posted: unknown
-- Date added: 2026-12-03
+- Date added: 2026-12-04
 - Location: Remote
-- Link: https://jobs.workable.com/view/psjuEaFAGamVwTgwsVfyEw/remote-implementation-specialist-in-united-states-at-classwallet
+- Link: https://jobs.workable.com/view/2a1PJ5VMapwJxmPAM36odL/remote-revenue-cycle-implementation-manager--dme%2Finfusion-in-united-states-at-prochant-us
 
-## Previously Viewed (159)
+## Previously Viewed (160)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -632,12 +632,13 @@ Last checked: December 03, 2026 at 03:40 PM
 - Link: https://careers.toasttab.com/jobs?gh_jid=8224585
 - Status: Closed as of 2026-09-30
 
-### [36%] cresta – Engagement Manager (Professional Services Sales) (greenhouse)
+~~### [36%] cresta – Engagement Manager (Professional Services Sales) (greenhouse)~~
 - Posted: 2026-08-24
 - Date added: 2026-09-17
 - Location: United States (Remote)
 - Score detail: title 35% | keywords 30% | experience 45% | domain 30% | education 50% | missing: SOW, pricing services, services attach, bookings, deal desk, conversational AI, contact-center AI, scoping engagements
 - Link: https://job-boards.greenhouse.io/cresta/jobs/5400255008
+- Status: Closed as of 2026-12-04
 
 ### [35%] Coursedog – Customer Support Engineer (workable)
 - Posted: unknown
@@ -653,12 +654,13 @@ Last checked: December 03, 2026 at 03:40 PM
 - Score detail: title 45% | keywords 20% | experience 65% | domain 15% | education 40% | missing: Lead Docket, Filevine, Vinesign, legal intake, e-sign workflows, deadline chains, field mapping, lead routing
 - Link: https://jobs.workable.com/view/nPoLfytRhVpEVyDmSG36Z3/remote-lead-docket-implementation-specialist-in-united-states-at-legal-intake-pros
 
-### [33%] alphasense – Account Manager, Consulting & Professional Services (greenhouse)
+~~### [33%] alphasense – Account Manager, Consulting & Professional Services (greenhouse)~~
 - Posted: 2026-10-05
 - Date added: 2026-10-05
 - Location: Remote - United States
 - Score detail: title 30% | keywords 25% | experience 40% | domain 35% | education 50% | missing: Account Management, Renewal, Retention Rate, Churn, Revenue Growth, Book of Business, Forecasting, Client Portfolio
 - Link: https://job-boards.greenhouse.io/alphasense/jobs/8868415002
+- Status: Closed as of 2026-12-04
 
 ### [31%] Partner One Capital – Sage Intacct Implementation Specialist (workable)
 - Posted: unknown
@@ -766,6 +768,12 @@ Last checked: December 03, 2026 at 03:40 PM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [not scored] ClassWallet – Implementation Specialist (workable)
+- Posted: unknown
+- Date added: 2026-12-03
+- Location: Remote
+- Link: https://jobs.workable.com/view/psjuEaFAGamVwTgwsVfyEw/remote-implementation-specialist-in-united-states-at-classwallet
 
 ### [not scored] uniti – Senior Implementation Manager (PST based) (ashby)
 - Posted: 2026-11-30
