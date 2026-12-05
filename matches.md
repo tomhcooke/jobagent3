@@ -1,16 +1,22 @@
 # Job Matches
 
-Last checked: December 04, 2026 at 09:26 PM
+Last checked: December 05, 2026 at 09:12 PM
 
-## New (1)
+## New (2)
 
-### [not scored] Prochant US – Revenue Cycle Implementation Manager- DME/Infusion (workable)
+### [not scored] BusRight – Implementation Specialist (workable)
 - Posted: unknown
-- Date added: 2026-12-04
+- Date added: 2026-12-05
 - Location: Remote
-- Link: https://jobs.workable.com/view/2a1PJ5VMapwJxmPAM36odL/remote-revenue-cycle-implementation-manager--dme%2Finfusion-in-united-states-at-prochant-us
+- Link: https://jobs.workable.com/view/tqbdniBbZ3HpALzKk1Ba48/remote-implementation-specialist-in-united-states-at-busright
 
-## Previously Viewed (160)
+### [not scored] submittable – Senior Manager, Technical Professional Services (greenhouse)
+- Posted: 2026-12-04
+- Date added: 2026-12-05
+- Location: Remote - US
+- Link: https://job-boards.greenhouse.io/submittable/jobs/6281276004
+
+## Previously Viewed (161)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -687,14 +693,13 @@ Last checked: December 04, 2026 at 09:26 PM
 - Link: https://job-boards.greenhouse.io/gitlab/jobs/8838331002
 - Status: Closed as of 2026-11-12
 
-~~### [NETWORK] [26%] salesforce – Senior Experience Architect (Professional Services) (workday)~~
+### [NETWORK] [26%] salesforce – Senior Experience Architect (Professional Services) (workday)
 - In network: Yes (you have a LinkedIn contact here)
 - Posted: Posted Yesterday
 - Date added: 2026-09-25
 - Location: 5 Locations
 - Score detail: title 20% | keywords 25% | experience 35% | domain 20% | education 30% | missing: UX/UI design, Design Thinking, interaction design, visual design, user research, stakeholder workshops, Salesforce platform, design portfolio
 - Link: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Remote/Senior-Experience-Architect--Professional-Services-_JR361440-1
-- Status: Closed as of 2026-11-26
 
 ~~### [NETWORK] [25%] cengage – Remote Customer Technical Support Representative, Monday - Friday, 11am – 7pm EST (workday)~~
 - In network: Yes (you have a LinkedIn contact here)
@@ -768,6 +773,12 @@ Last checked: December 04, 2026 at 09:26 PM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [not scored] Prochant US – Revenue Cycle Implementation Manager- DME/Infusion (workable)
+- Posted: unknown
+- Date added: 2026-12-04
+- Location: Remote
+- Link: https://jobs.workable.com/view/2a1PJ5VMapwJxmPAM36odL/remote-revenue-cycle-implementation-manager--dme%2Finfusion-in-united-states-at-prochant-us
 
 ### [not scored] ClassWallet – Implementation Specialist (workable)
 - Posted: unknown
