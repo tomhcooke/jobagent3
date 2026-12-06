@@ -1,22 +1,12 @@
 # Job Matches
 
-Last checked: December 05, 2026 at 09:12 PM
+Last checked: December 06, 2026 at 09:08 PM
 
-## New (2)
+## New (0)
 
-### [not scored] BusRight – Implementation Specialist (workable)
-- Posted: unknown
-- Date added: 2026-12-05
-- Location: Remote
-- Link: https://jobs.workable.com/view/tqbdniBbZ3HpALzKk1Ba48/remote-implementation-specialist-in-united-states-at-busright
+*Nothing here.*
 
-### [not scored] submittable – Senior Manager, Technical Professional Services (greenhouse)
-- Posted: 2026-12-04
-- Date added: 2026-12-05
-- Location: Remote - US
-- Link: https://job-boards.greenhouse.io/submittable/jobs/6281276004
-
-## Previously Viewed (161)
+## Previously Viewed (163)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -160,12 +150,13 @@ Last checked: December 05, 2026 at 09:12 PM
 - Link: https://www.samsara.com/company/careers/roles/8143242?gh_jid=8143242
 - Status: Closed as of 2026-10-22
 
-### [67%] samsara – Implementation Consultant (greenhouse)
+~~### [67%] samsara – Implementation Consultant (greenhouse)~~
 - Posted: 2026-10-07
 - Date added: 2026-10-08
 - Location: Remote - CA
 - Score detail: title 85% | keywords 60% | experience 75% | domain 40% | education 90% | missing: IoT, French fluency, fleet/telematics, account health, training sessions, launch plans, Mid-Market SaaS, consultative skills
 - Link: https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004
+- Status: Closed as of 2026-12-06
 
 ### [67%] savvymoney – Senior Implementation Manager - Fintech (Dublin, CA or USA Remote) (ashby)
 - Posted: 2026-10-02
@@ -773,6 +764,18 @@ Last checked: December 05, 2026 at 09:12 PM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [not scored] BusRight – Implementation Specialist (workable)
+- Posted: unknown
+- Date added: 2026-12-05
+- Location: Remote
+- Link: https://jobs.workable.com/view/tqbdniBbZ3HpALzKk1Ba48/remote-implementation-specialist-in-united-states-at-busright
+
+### [not scored] submittable – Senior Manager, Technical Professional Services (greenhouse)
+- Posted: 2026-12-04
+- Date added: 2026-12-05
+- Location: Remote - US
+- Link: https://job-boards.greenhouse.io/submittable/jobs/6281276004
 
 ### [not scored] Prochant US – Revenue Cycle Implementation Manager- DME/Infusion (workable)
 - Posted: unknown
