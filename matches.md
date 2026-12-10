@@ -1,16 +1,28 @@
 # Job Matches
 
-Last checked: December 08, 2026 at 11:58 PM
+Last checked: December 10, 2026 at 03:59 AM
 
-## New (1)
+## New (3)
 
-### [not scored] PracticeTek – Onboarding Specialist - Dental/Ortho (workable)
+### [not scored] 15five – Professional Services Manager (lever)
+- Posted: 2026-12-09
+- Date added: 2026-12-10
+- Location: US, Remote
+- Link: https://jobs.lever.co/15five/37e4a1b7-c3d5-41c6-92b8-cfa07e75a118
+
+### [not scored] Jacobian – Implementation Consultant (workable)
 - Posted: unknown
-- Date added: 2026-12-08
+- Date added: 2026-12-10
 - Location: Remote
-- Link: https://jobs.workable.com/view/bgQ61MTXBFUgcnSpvHz1XY/remote-onboarding-specialist---dental%2Fortho-in-united-states-at-practicetek
+- Link: https://jobs.workable.com/view/icUZizoQESawidJ87ZNacw/remote-implementation-consultant-in-united-states-at-jacobian
 
-## Previously Viewed (163)
+### [not scored] braze – Senior CX Operations Lead, Professional Services (greenhouse)
+- Posted: 2026-11-03
+- Date added: 2026-12-10
+- Location: Chicago
+- Link: https://job-boards.greenhouse.io/braze/jobs/8332388
+
+## Previously Viewed (164)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -768,6 +780,12 @@ Last checked: December 08, 2026 at 11:58 PM
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
 
+### [not scored] PracticeTek – Onboarding Specialist - Dental/Ortho (workable)
+- Posted: unknown
+- Date added: 2026-12-08
+- Location: Remote
+- Link: https://jobs.workable.com/view/bgQ61MTXBFUgcnSpvHz1XY/remote-onboarding-specialist---dental%2Fortho-in-united-states-at-practicetek
+
 ### [not scored] BusRight – Implementation Specialist (workable)
 - Posted: unknown
 - Date added: 2026-12-05
@@ -1141,12 +1159,13 @@ Last checked: December 08, 2026 at 11:58 PM
 - Location: Chicago
 - Link: https://www.asana.com/jobs/apply/8304591?gh_jid=8304591
 
-### [NETWORK] [not scored] asana – Implementation Manager (greenhouse)
+~~### [NETWORK] [not scored] asana – Implementation Manager (greenhouse)~~
 - In network: Yes (you have a LinkedIn contact here)
 - Posted: 2026-10-26
 - Date added: 2026-10-27
 - Location: US CA - Remote
 - Link: https://www.asana.com/jobs/apply/8311197?gh_jid=8311197
+- Status: Closed as of 2026-12-10
 
 ### [NETWORK] [not scored] gitlab – Senior Professional Services Engineer - PubSec (greenhouse)
 - In network: Yes (you have a LinkedIn contact here)
