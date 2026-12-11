@@ -1,28 +1,29 @@
 # Job Matches
 
-Last checked: December 10, 2026 at 03:59 AM
+Last checked: December 11, 2026 at 06:27 AM
 
 ## New (3)
 
-### [not scored] 15five – Professional Services Manager (lever)
-- Posted: 2026-12-09
-- Date added: 2026-12-10
-- Location: US, Remote
-- Link: https://jobs.lever.co/15five/37e4a1b7-c3d5-41c6-92b8-cfa07e75a118
+### [not scored] fourkites –  Implementation Manager  (greenhouse)
+- Posted: 2026-12-10
+- Date added: 2026-12-11
+- Location: Chicago, IL or Remote, USA
+- Link: https://job-boards.greenhouse.io/fourkites/jobs/8446565
 
-### [not scored] Jacobian – Implementation Consultant (workable)
-- Posted: unknown
-- Date added: 2026-12-10
-- Location: Remote
-- Link: https://jobs.workable.com/view/icUZizoQESawidJ87ZNacw/remote-implementation-consultant-in-united-states-at-jacobian
+### [NETWORK] [not scored] gitlab – Professional Services Technical Architect (greenhouse)
+- In network: Yes (you have a LinkedIn contact here)
+- Posted: 2026-12-10
+- Date added: 2026-12-11
+- Location: Remote, KSA
+- Link: https://job-boards.greenhouse.io/gitlab/jobs/8967026002
 
-### [not scored] braze – Senior CX Operations Lead, Professional Services (greenhouse)
-- Posted: 2026-11-03
-- Date added: 2026-12-10
-- Location: Chicago
-- Link: https://job-boards.greenhouse.io/braze/jobs/8332388
+### [not scored] opengov – Manager II, Professional Services (Consulting) (ashby)
+- Posted: 2026-12-10
+- Date added: 2026-12-11
+- Location: US | Illinois | Chicago
+- Link: https://jobs.ashbyhq.com/opengov/edad1471-cc7b-4842-b99e-8c40ed0f3c9d
 
-## Previously Viewed (164)
+## Previously Viewed (167)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -779,6 +780,24 @@ Last checked: December 10, 2026 at 03:59 AM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [not scored] 15five – Professional Services Manager (lever)
+- Posted: 2026-12-09
+- Date added: 2026-12-10
+- Location: US, Remote
+- Link: https://jobs.lever.co/15five/37e4a1b7-c3d5-41c6-92b8-cfa07e75a118
+
+### [not scored] Jacobian – Implementation Consultant (workable)
+- Posted: unknown
+- Date added: 2026-12-10
+- Location: Remote
+- Link: https://jobs.workable.com/view/icUZizoQESawidJ87ZNacw/remote-implementation-consultant-in-united-states-at-jacobian
+
+### [not scored] braze – Senior CX Operations Lead, Professional Services (greenhouse)
+- Posted: 2026-11-03
+- Date added: 2026-12-10
+- Location: Chicago
+- Link: https://job-boards.greenhouse.io/braze/jobs/8332388
 
 ### [not scored] PracticeTek – Onboarding Specialist - Dental/Ortho (workable)
 - Posted: unknown
