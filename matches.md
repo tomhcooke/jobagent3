@@ -1,29 +1,22 @@
 # Job Matches
 
-Last checked: December 11, 2026 at 06:27 AM
+Last checked: December 12, 2026 at 06:25 AM
 
-## New (3)
+## New (2)
 
-### [not scored] fourkites –  Implementation Manager  (greenhouse)
-- Posted: 2026-12-10
-- Date added: 2026-12-11
-- Location: Chicago, IL or Remote, USA
-- Link: https://job-boards.greenhouse.io/fourkites/jobs/8446565
+### [not scored] PracticeTek – Software Onboarding Specialist - Chiropractic (workable)
+- Posted: unknown
+- Date added: 2026-12-12
+- Location: Remote
+- Link: https://jobs.workable.com/view/oGXSEU5CB5Hmy42RNc3B8c/remote-software-onboarding-specialist---chiropractic-in-united-states-at-practicetek
 
-### [NETWORK] [not scored] gitlab – Professional Services Technical Architect (greenhouse)
-- In network: Yes (you have a LinkedIn contact here)
-- Posted: 2026-12-10
-- Date added: 2026-12-11
-- Location: Remote, KSA
-- Link: https://job-boards.greenhouse.io/gitlab/jobs/8967026002
+### [not scored] temporal – Director, Professional Services (ashby)
+- Posted: 2026-12-11
+- Date added: 2026-12-12
+- Location: Remote - United States (Remote)
+- Link: https://jobs.ashbyhq.com/temporal/fd1edd91-e067-4211-81cf-641972eb6cdc
 
-### [not scored] opengov – Manager II, Professional Services (Consulting) (ashby)
-- Posted: 2026-12-10
-- Date added: 2026-12-11
-- Location: US | Illinois | Chicago
-- Link: https://jobs.ashbyhq.com/opengov/edad1471-cc7b-4842-b99e-8c40ed0f3c9d
-
-## Previously Viewed (167)
+## Previously Viewed (170)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -700,13 +693,14 @@ Last checked: December 11, 2026 at 06:27 AM
 - Link: https://job-boards.greenhouse.io/gitlab/jobs/8838331002
 - Status: Closed as of 2026-11-12
 
-### [NETWORK] [26%] salesforce – Senior Experience Architect (Professional Services) (workday)
+~~### [NETWORK] [26%] salesforce – Senior Experience Architect (Professional Services) (workday)~~
 - In network: Yes (you have a LinkedIn contact here)
 - Posted: Posted Yesterday
 - Date added: 2026-09-25
 - Location: 5 Locations
 - Score detail: title 20% | keywords 25% | experience 35% | domain 20% | education 30% | missing: UX/UI design, Design Thinking, interaction design, visual design, user research, stakeholder workshops, Salesforce platform, design portfolio
 - Link: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Remote/Senior-Experience-Architect--Professional-Services-_JR361440-1
+- Status: Closed as of 2026-12-12
 
 ~~### [NETWORK] [25%] cengage – Remote Customer Technical Support Representative, Monday - Friday, 11am – 7pm EST (workday)~~
 - In network: Yes (you have a LinkedIn contact here)
@@ -780,6 +774,25 @@ Last checked: December 11, 2026 at 06:27 AM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [not scored] fourkites –  Implementation Manager  (greenhouse)
+- Posted: 2026-12-10
+- Date added: 2026-12-11
+- Location: Chicago, IL or Remote, USA
+- Link: https://job-boards.greenhouse.io/fourkites/jobs/8446565
+
+### [NETWORK] [not scored] gitlab – Professional Services Technical Architect (greenhouse)
+- In network: Yes (you have a LinkedIn contact here)
+- Posted: 2026-12-10
+- Date added: 2026-12-11
+- Location: Remote, KSA
+- Link: https://job-boards.greenhouse.io/gitlab/jobs/8967026002
+
+### [not scored] opengov – Manager II, Professional Services (Consulting) (ashby)
+- Posted: 2026-12-10
+- Date added: 2026-12-11
+- Location: US | Illinois | Chicago
+- Link: https://jobs.ashbyhq.com/opengov/edad1471-cc7b-4842-b99e-8c40ed0f3c9d
 
 ### [not scored] 15five – Professional Services Manager (lever)
 - Posted: 2026-12-09
