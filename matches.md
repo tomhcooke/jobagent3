@@ -1,10 +1,15 @@
 # Job Matches
 
-Last checked: December 14, 2026 at 04:11 AM
+Last checked: December 15, 2026 at 10:37 AM
 
-## New (0)
+## New (1)
 
-*Nothing here.*
+### [NETWORK] [not scored] gitlab – Senior Manager of Public Sector, Professional Services (greenhouse)
+- In network: Yes (you have a LinkedIn contact here)
+- Posted: 2026-12-14
+- Date added: 2026-12-15
+- Location: Remote, United States
+- Link: https://job-boards.greenhouse.io/gitlab/jobs/8980155002
 
 ## Previously Viewed (172)
 
