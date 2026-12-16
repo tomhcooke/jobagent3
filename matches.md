@@ -1,17 +1,12 @@
 # Job Matches
 
-Last checked: December 15, 2026 at 10:37 AM
+Last checked: December 16, 2026 at 06:23 AM
 
-## New (1)
+## New (0)
 
-### [NETWORK] [not scored] gitlab – Senior Manager of Public Sector, Professional Services (greenhouse)
-- In network: Yes (you have a LinkedIn contact here)
-- Posted: 2026-12-14
-- Date added: 2026-12-15
-- Location: Remote, United States
-- Link: https://job-boards.greenhouse.io/gitlab/jobs/8980155002
+*Nothing here.*
 
-## Previously Viewed (172)
+## Previously Viewed (173)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -769,6 +764,13 @@ Last checked: December 15, 2026 at 10:37 AM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [NETWORK] [not scored] gitlab – Senior Manager of Public Sector, Professional Services (greenhouse)
+- In network: Yes (you have a LinkedIn contact here)
+- Posted: 2026-12-14
+- Date added: 2026-12-15
+- Location: Remote, United States
+- Link: https://job-boards.greenhouse.io/gitlab/jobs/8980155002
 
 ### [not scored] PracticeTek – Software Onboarding Specialist - Chiropractic (workable)
 - Posted: unknown
