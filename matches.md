@@ -1,10 +1,15 @@
 # Job Matches
 
-Last checked: December 16, 2026 at 09:34 PM
+Last checked: December 17, 2026 at 06:15 PM
 
-## New (0)
+## New (1)
 
-*Nothing here.*
+### [NETWORK] [not scored] qualtrics – Client Implementation Manager (greenhouse)
+- In network: Yes (you have a LinkedIn contact here)
+- Posted: 2026-12-16
+- Date added: 2026-12-17
+- Location: Chicago, Illinois, United States
+- Link: https://www.qualtrics.com/careers/us/en/job/8496676?gh_jid=8496676
 
 ## Previously Viewed (173)
 
@@ -321,12 +326,13 @@ Last checked: December 16, 2026 at 09:34 PM
 - Link: https://job-boards.greenhouse.io/logicgate/jobs/4723421005
 - Status: Closed as of 2026-10-12
 
-### [58%] logicgate – Professional Services Manager (Chicago, IL or Bellevue, Wa) (greenhouse)
+~~### [58%] logicgate – Professional Services Manager (Chicago, IL or Bellevue, Wa) (greenhouse)~~
 - Posted: 2026-10-12
 - Date added: 2026-10-12
 - Location: Bellevue, Washington, United States, Chicago, Illinois, United States
 - Score detail: title 65% | keywords 55% | experience 80% | domain 30% | education 60% | missing: GRC, Risk Cloud, compliance frameworks, third-party risk, audit, solution architecture, AuditBoard, OneTrust
 - Link: https://www.logicgate.ai/company/careers/?gh_jid=4742986005
+- Status: Closed as of 2026-12-17
 
 ~~### [58%] opengov – Manager II, Professional Services (ashby)~~
 - Posted: 2026-10-02
@@ -863,11 +869,12 @@ Last checked: December 16, 2026 at 09:34 PM
 - Location: Remote - USA
 - Link: https://abnormal.ai/careers/jobs/8214209003?gh_jid=8214209003
 
-### [not scored] opengov – Sr. Manager, Professional Services (ashby)
+~~### [not scored] opengov – Sr. Manager, Professional Services (ashby)~~
 - Posted: 2026-11-24
 - Date added: 2026-11-25
 - Location: US | Illinois | Chicago
 - Link: https://jobs.ashbyhq.com/opengov/b60b1c52-22cb-4a52-8eb8-b3cff6b9a275
+- Status: Closed as of 2026-12-17
 
 ### [not scored] Zirous – Senior Zendesk Implementation Consultant (workable)
 - Posted: unknown
