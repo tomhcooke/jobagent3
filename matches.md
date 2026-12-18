@@ -1,17 +1,22 @@
 # Job Matches
 
-Last checked: December 17, 2026 at 06:15 PM
+Last checked: December 18, 2026 at 06:01 PM
 
-## New (1)
+## New (2)
 
-### [NETWORK] [not scored] qualtrics – Client Implementation Manager (greenhouse)
-- In network: Yes (you have a LinkedIn contact here)
-- Posted: 2026-12-16
-- Date added: 2026-12-17
-- Location: Chicago, Illinois, United States
-- Link: https://www.qualtrics.com/careers/us/en/job/8496676?gh_jid=8496676
+### [not scored] samsara – Regional Sales Director, Asset Tags, Product Specialists (greenhouse)
+- Posted: 2026-12-17
+- Date added: 2026-12-18
+- Location: Remote - US
+- Link: https://www.samsara.com/company/careers/roles/8498830?gh_jid=8498830
 
-## Previously Viewed (173)
+### [not scored] samsara – Regional Sales Director, Connected Asset Maintenance, Product Specialists (greenhouse)
+- Posted: 2026-12-17
+- Date added: 2026-12-18
+- Location: Remote - US
+- Link: https://www.samsara.com/company/careers/roles/8498772?gh_jid=8498772
+
+## Previously Viewed (174)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -771,6 +776,14 @@ Last checked: December 17, 2026 at 06:15 PM
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
 
+~~### [NETWORK] [not scored] qualtrics – Client Implementation Manager (greenhouse)~~
+- In network: Yes (you have a LinkedIn contact here)
+- Posted: 2026-12-16
+- Date added: 2026-12-17
+- Location: Chicago, Illinois, United States
+- Link: https://www.qualtrics.com/careers/us/en/job/8496676?gh_jid=8496676
+- Status: Closed as of 2026-12-18
+
 ### [NETWORK] [not scored] gitlab – Senior Manager of Public Sector, Professional Services (greenhouse)
 - In network: Yes (you have a LinkedIn contact here)
 - Posted: 2026-12-14
@@ -939,12 +952,13 @@ Last checked: December 17, 2026 at 06:15 PM
 - Location: 3 Locations
 - Link: https://cdk.wd1.myworkdayjobs.com/CDK/job/Hoffman-Estates-IL-USA/Associate-Implementation-Specialist_JR9441-1
 
-### [NETWORK] [not scored] gitlab – Professional Services, Program Manager (greenhouse)
+~~### [NETWORK] [not scored] gitlab – Professional Services, Program Manager (greenhouse)~~
 - In network: Yes (you have a LinkedIn contact here)
 - Posted: 2026-11-06
 - Date added: 2026-11-20
 - Location: Remote, United States
 - Link: https://job-boards.greenhouse.io/gitlab/jobs/8929468002
+- Status: Closed as of 2026-12-18
 
 ### [NETWORK] [not scored] launchdarkly – Release Strategist, Professional Services (greenhouse)
 - In network: Yes (you have a LinkedIn contact here)
