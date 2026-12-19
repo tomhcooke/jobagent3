@@ -1,22 +1,12 @@
 # Job Matches
 
-Last checked: December 18, 2026 at 06:01 PM
+Last checked: December 19, 2026 at 05:30 PM
 
-## New (2)
+## New (0)
 
-### [not scored] samsara – Regional Sales Director, Asset Tags, Product Specialists (greenhouse)
-- Posted: 2026-12-17
-- Date added: 2026-12-18
-- Location: Remote - US
-- Link: https://www.samsara.com/company/careers/roles/8498830?gh_jid=8498830
+*Nothing here.*
 
-### [not scored] samsara – Regional Sales Director, Connected Asset Maintenance, Product Specialists (greenhouse)
-- Posted: 2026-12-17
-- Date added: 2026-12-18
-- Location: Remote - US
-- Link: https://www.samsara.com/company/careers/roles/8498772?gh_jid=8498772
-
-## Previously Viewed (174)
+## Previously Viewed (176)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -712,13 +702,14 @@ Last checked: December 18, 2026 at 06:01 PM
 - Link: https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers/job/Kentucky-USA/Customer-Technical-Support-Representative_R2026-289
 - Status: Closed as of 2026-10-02
 
-### [NETWORK] [23%] gitlab – Professional Services Engineer - West  (greenhouse)
+~~### [NETWORK] [23%] gitlab – Professional Services Engineer - West  (greenhouse)~~
 - In network: Yes (you have a LinkedIn contact here)
 - Posted: 2026-09-30
 - Date added: 2026-10-01
 - Location: Remote
 - Score detail: title 25% | keywords 15% | experience 40% | domain 15% | education 30% | missing: Terraform, Ansible, CI/CD, Kubernetes, Git/GitLab, Cloud architecture, DevSecOps, Congregate
 - Link: https://job-boards.greenhouse.io/gitlab/jobs/8857335002
+- Status: Closed as of 2026-12-19
 
 ~~### [NETWORK] [22%] salesforce – Sr. Account Partner / Account Partner Director, Professional Services — Manufacturing (workday)~~
 - In network: Yes (you have a LinkedIn contact here)
@@ -775,6 +766,18 @@ Last checked: December 18, 2026 at 06:01 PM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [not scored] samsara – Regional Sales Director, Asset Tags, Product Specialists (greenhouse)
+- Posted: 2026-12-17
+- Date added: 2026-12-18
+- Location: Remote - US
+- Link: https://www.samsara.com/company/careers/roles/8498830?gh_jid=8498830
+
+### [not scored] samsara – Regional Sales Director, Connected Asset Maintenance, Product Specialists (greenhouse)
+- Posted: 2026-12-17
+- Date added: 2026-12-18
+- Location: Remote - US
+- Link: https://www.samsara.com/company/careers/roles/8498772?gh_jid=8498772
 
 ~~### [NETWORK] [not scored] qualtrics – Client Implementation Manager (greenhouse)~~
 - In network: Yes (you have a LinkedIn contact here)
