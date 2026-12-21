@@ -1,10 +1,14 @@
 # Job Matches
 
-Last checked: December 20, 2026 at 05:39 PM
+Last checked: December 21, 2026 at 09:30 PM
 
-## New (0)
+## New (1)
 
-*Nothing here.*
+### [not scored] opengov – Implementation Consultant (ashby)
+- Posted: 2026-12-21
+- Date added: 2026-12-21
+- Location: US | Illinois | Chicago
+- Link: https://jobs.ashbyhq.com/opengov/af369ffc-2b66-4bb9-b772-b3e8cb2423b1
 
 ## Previously Viewed (176)
 
@@ -150,12 +154,13 @@ Last checked: December 20, 2026 at 05:39 PM
 - Link: https://www.samsara.com/company/careers/roles/8143242?gh_jid=8143242
 - Status: Closed as of 2026-10-22
 
-### [67%] samsara – Implementation Consultant (greenhouse)
+~~### [67%] samsara – Implementation Consultant (greenhouse)~~
 - Posted: 2026-10-07
 - Date added: 2026-10-08
 - Location: Remote - CA
 - Score detail: title 85% | keywords 60% | experience 75% | domain 40% | education 90% | missing: IoT, French fluency, fleet/telematics, account health, training sessions, launch plans, Mid-Market SaaS, consultative skills
 - Link: https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004
+- Status: Closed as of 2026-12-21
 
 ### [67%] savvymoney – Senior Implementation Manager - Fintech (Dublin, CA or USA Remote) (ashby)
 - Posted: 2026-10-02
@@ -982,11 +987,12 @@ Last checked: December 20, 2026 at 05:39 PM
 - Location: Remote
 - Link: https://jobs.workable.com/view/kjDb4qtp1N3thrCnhsxqM7/remote-customer-onboarding-manager-in-united-states-at-practicetek
 
-### [not scored] samsara – Implementation Consultant (greenhouse)
+~~### [not scored] samsara – Implementation Consultant (greenhouse)~~
 - Posted: 2026-11-18
 - Date added: 2026-11-19
 - Location: Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX
 - Link: https://www.samsara.com/company/careers/roles/8367418?gh_jid=8367418
+- Status: Closed as of 2026-12-21
 
 ### [not scored] Carazo Enterprise SL – Technical Project Manager - E-commerce, SEO (workable)
 - Posted: unknown
