@@ -1,16 +1,16 @@
 # Job Matches
 
-Last checked: December 21, 2026 at 09:30 PM
+Last checked: December 22, 2026 at 07:52 PM
 
 ## New (1)
 
-### [not scored] opengov – Implementation Consultant (ashby)
-- Posted: 2026-12-21
-- Date added: 2026-12-21
-- Location: US | Illinois | Chicago
-- Link: https://jobs.ashbyhq.com/opengov/af369ffc-2b66-4bb9-b772-b3e8cb2423b1
+### [not scored] BusPlanner – Implementation Consultant (workable)
+- Posted: unknown
+- Date added: 2026-12-22
+- Location: Remote
+- Link: https://jobs.workable.com/view/kQKWbA2NSFvqaEZ5uQomS1/remote-implementation-consultant-in-united-states-at-busplanner
 
-## Previously Viewed (176)
+## Previously Viewed (177)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -154,13 +154,12 @@ Last checked: December 21, 2026 at 09:30 PM
 - Link: https://www.samsara.com/company/careers/roles/8143242?gh_jid=8143242
 - Status: Closed as of 2026-10-22
 
-~~### [67%] samsara – Implementation Consultant (greenhouse)~~
+### [67%] samsara – Implementation Consultant (greenhouse)
 - Posted: 2026-10-07
 - Date added: 2026-10-08
 - Location: Remote - CA
 - Score detail: title 85% | keywords 60% | experience 75% | domain 40% | education 90% | missing: IoT, French fluency, fleet/telematics, account health, training sessions, launch plans, Mid-Market SaaS, consultative skills
 - Link: https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004
-- Status: Closed as of 2026-12-21
 
 ### [67%] savvymoney – Senior Implementation Manager - Fintech (Dublin, CA or USA Remote) (ashby)
 - Posted: 2026-10-02
@@ -772,6 +771,12 @@ Last checked: December 21, 2026 at 09:30 PM
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
 
+### [not scored] opengov – Implementation Consultant (ashby)
+- Posted: 2026-12-21
+- Date added: 2026-12-21
+- Location: US | Illinois | Chicago
+- Link: https://jobs.ashbyhq.com/opengov/af369ffc-2b66-4bb9-b772-b3e8cb2423b1
+
 ### [not scored] samsara – Regional Sales Director, Asset Tags, Product Specialists (greenhouse)
 - Posted: 2026-12-17
 - Date added: 2026-12-18
@@ -1055,11 +1060,12 @@ Last checked: December 21, 2026 at 09:30 PM
 - Location: Remote
 - Link: https://jobs.workable.com/view/gg5V2Wxn3WxdyoaGTGxUYU/remote-us---professional-services-coordinator-in-united-states-at-airs-medical-inc
 
-### [not scored] opengov – Implementation Consultant (ashby)
+~~### [not scored] opengov – Implementation Consultant (ashby)~~
 - Posted: 2026-11-13
 - Date added: 2026-11-13
 - Location: US | Illinois | Chicago
 - Link: https://jobs.ashbyhq.com/opengov/bae701be-f5d6-4f14-bc73-38eff1616e80
+- Status: Closed as of 2026-12-22
 
 ### [not scored] SmartLogic – Senior Technical Project Manager (Contract) (workable)
 - Posted: unknown
