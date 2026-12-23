@@ -1,16 +1,16 @@
 # Job Matches
 
-Last checked: December 22, 2026 at 07:52 PM
+Last checked: December 23, 2026 at 07:30 PM
 
 ## New (1)
 
-### [not scored] BusPlanner – Implementation Consultant (workable)
+### [not scored] Vatica Health – Technical Implementation Manager, Healthcare Data Integration (workable)
 - Posted: unknown
-- Date added: 2026-12-22
+- Date added: 2026-12-23
 - Location: Remote
-- Link: https://jobs.workable.com/view/kQKWbA2NSFvqaEZ5uQomS1/remote-implementation-consultant-in-united-states-at-busplanner
+- Link: https://jobs.workable.com/view/ruNmyZNRzFg5vedWDsPjt3/remote-technical-implementation-manager%2C-healthcare-data-integration-in-united-states-at-vatica-health
 
-## Previously Viewed (177)
+## Previously Viewed (178)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -154,12 +154,13 @@ Last checked: December 22, 2026 at 07:52 PM
 - Link: https://www.samsara.com/company/careers/roles/8143242?gh_jid=8143242
 - Status: Closed as of 2026-10-22
 
-### [67%] samsara – Implementation Consultant (greenhouse)
+~~### [67%] samsara – Implementation Consultant (greenhouse)~~
 - Posted: 2026-10-07
 - Date added: 2026-10-08
 - Location: Remote - CA
 - Score detail: title 85% | keywords 60% | experience 75% | domain 40% | education 90% | missing: IoT, French fluency, fleet/telematics, account health, training sessions, launch plans, Mid-Market SaaS, consultative skills
 - Link: https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004
+- Status: Closed as of 2026-12-23
 
 ### [67%] savvymoney – Senior Implementation Manager - Fintech (Dublin, CA or USA Remote) (ashby)
 - Posted: 2026-10-02
@@ -770,6 +771,12 @@ Last checked: December 22, 2026 at 07:52 PM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [not scored] BusPlanner – Implementation Consultant (workable)
+- Posted: unknown
+- Date added: 2026-12-22
+- Location: Remote
+- Link: https://jobs.workable.com/view/kQKWbA2NSFvqaEZ5uQomS1/remote-implementation-consultant-in-united-states-at-busplanner
 
 ### [not scored] opengov – Implementation Consultant (ashby)
 - Posted: 2026-12-21
