@@ -1,16 +1,12 @@
 # Job Matches
 
-Last checked: December 23, 2026 at 07:30 PM
+Last checked: December 24, 2026 at 07:27 PM
 
-## New (1)
+## New (0)
 
-### [not scored] Vatica Health – Technical Implementation Manager, Healthcare Data Integration (workable)
-- Posted: unknown
-- Date added: 2026-12-23
-- Location: Remote
-- Link: https://jobs.workable.com/view/ruNmyZNRzFg5vedWDsPjt3/remote-technical-implementation-manager%2C-healthcare-data-integration-in-united-states-at-vatica-health
+*Nothing here.*
 
-## Previously Viewed (178)
+## Previously Viewed (179)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -771,6 +767,12 @@ Last checked: December 23, 2026 at 07:30 PM
 - Score detail: title 10% | keywords 15% | experience 20% | domain 5% | education 5% | missing: JD or equivalent legal qualification, practicing law, Vault 50 law firm, General Counsel relationships, legal professionals management, customer adoption/expansion, legal engineer, in-house counsel
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
+
+### [not scored] Vatica Health – Technical Implementation Manager, Healthcare Data Integration (workable)
+- Posted: unknown
+- Date added: 2026-12-23
+- Location: Remote
+- Link: https://jobs.workable.com/view/ruNmyZNRzFg5vedWDsPjt3/remote-technical-implementation-manager%2C-healthcare-data-integration-in-united-states-at-vatica-health
 
 ### [not scored] BusPlanner – Implementation Consultant (workable)
 - Posted: unknown
