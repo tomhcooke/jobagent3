@@ -1,10 +1,14 @@
 # Job Matches
 
-Last checked: December 28, 2026 at 11:14 PM
+Last checked: December 29, 2026 at 08:40 PM
 
-## New (0)
+## New (1)
 
-*Nothing here.*
+### [not scored] opengov – Implementation Consultant (Grants Management) (ashby)
+- Posted: 2026-12-29
+- Date added: 2026-12-29
+- Location: US | Illinois | Chicago
+- Link: https://jobs.ashbyhq.com/opengov/9032ea16-3f20-4a9b-8027-80d7ca288078
 
 ## Previously Viewed (179)
 
