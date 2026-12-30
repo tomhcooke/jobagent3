@@ -1,16 +1,16 @@
 # Job Matches
 
-Last checked: December 29, 2026 at 08:40 PM
+Last checked: December 30, 2026 at 11:45 PM
 
 ## New (1)
 
-### [not scored] opengov – Implementation Consultant (Grants Management) (ashby)
-- Posted: 2026-12-29
-- Date added: 2026-12-29
-- Location: US | Illinois | Chicago
-- Link: https://jobs.ashbyhq.com/opengov/9032ea16-3f20-4a9b-8027-80d7ca288078
+### [not scored] harvey – Legal Engineer, Product Specialist - Remote (Bentonville, AR) (ashby)
+- Posted: 2026-12-30
+- Date added: 2026-12-30
+- Location: Remote - Remote
+- Link: https://jobs.ashbyhq.com/harvey/42937ad1-06d5-46ec-999a-cb7b1fe7752a
 
-## Previously Viewed (179)
+## Previously Viewed (180)
 
 ~~### [78%] fourkites –  Implementation Manager  (greenhouse)~~
 - Posted: 2026-06-25
@@ -772,6 +772,12 @@ Last checked: December 29, 2026 at 08:40 PM
 - Link: https://jobs.ashbyhq.com/harvey/07d354ff-5d99-4432-bbad-68818ee2b25e
 - Status: Closed as of 2026-10-16
 
+### [not scored] opengov – Implementation Consultant (Grants Management) (ashby)
+- Posted: 2026-12-29
+- Date added: 2026-12-29
+- Location: US | Illinois | Chicago
+- Link: https://jobs.ashbyhq.com/opengov/9032ea16-3f20-4a9b-8027-80d7ca288078
+
 ### [not scored] Vatica Health – Technical Implementation Manager, Healthcare Data Integration (workable)
 - Posted: unknown
 - Date added: 2026-12-23
@@ -1291,11 +1297,12 @@ Last checked: December 29, 2026 at 08:40 PM
 - Link: https://jobs.ashbyhq.com/snyk/a8b9e9fc-473b-4daf-9b32-96ea103e81a1
 - Status: Closed as of 2026-11-06
 
-### [not scored] starburst – Customer Support Engineer (greenhouse)
+~~### [not scored] starburst – Customer Support Engineer (greenhouse)~~
 - Posted: 2026-10-21
 - Date added: 2026-10-22
 - Location: US, West
 - Link: https://job-boards.greenhouse.io/starburst/jobs/5455394008
+- Status: Closed as of 2026-12-30
 
 ### [not scored] SchooLinks – Implementation Manager (workable)
 - Posted: unknown
