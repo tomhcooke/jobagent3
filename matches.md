@@ -1,6 +1,6 @@
 # Job Matches
 
-Last checked: December 31, 2026 at 08:28 PM
+Last checked: January 01, 2027 at 08:43 PM
 
 ## New (0)
 
@@ -792,11 +792,12 @@ Last checked: December 31, 2026 at 08:28 PM
 - Location: Remote
 - Link: https://jobs.workable.com/view/kQKWbA2NSFvqaEZ5uQomS1/remote-implementation-consultant-in-united-states-at-busplanner
 
-### [not scored] opengov – Implementation Consultant (ashby)
+~~### [not scored] opengov – Implementation Consultant (ashby)~~
 - Posted: 2026-12-21
 - Date added: 2026-12-21
 - Location: US | Illinois | Chicago
 - Link: https://jobs.ashbyhq.com/opengov/af369ffc-2b66-4bb9-b772-b3e8cb2423b1
+- Status: Closed as of 2027-01-01
 
 ### [not scored] samsara – Regional Sales Director, Asset Tags, Product Specialists (greenhouse)
 - Posted: 2026-12-17
